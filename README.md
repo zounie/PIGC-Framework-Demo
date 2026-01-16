@@ -27,7 +27,10 @@ The code relies only on standard scientific computing libraries. You can install
 
 ```bash
 pip install pandas numpy
+``` 
 
 ### 2. Running the Demo
 To execute the calculation and view the PIGC parameters (e.g., $C$, $W$, $E_{ur,a}$, $E_{ur,f}$, $MFC_f$, $HI_f$):
+
+```bash
 python main.py
